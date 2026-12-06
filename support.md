@@ -5,7 +5,7 @@ permalink: /support/
 
 # Student Planner: Support
 
-Questions, bugs or ideas: open an issue at [github.com/Lucas-Frazao/student-planner-site/issues](https://github.com/Lucas-Frazao/student-planner-site/issues). Please include your phone model and its iOS or Android version.
+Questions, bugs or ideas: email [lucasfrazao.apps@gmail.com](mailto:lucasfrazao.apps@gmail.com), or tap **Send feedback** in the app (Today → ⚙︎ Settings → About). If you write from another device, please include your phone model and its iOS version.
 
 ## Common questions
 

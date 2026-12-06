@@ -36,4 +36,4 @@ Delete the app to remove everything it stored on your device. To remove it from 
 If this policy changes (for example, if an optional sync feature is added later), we'll update this page and the date above, and describe the change in the app's release notes. Optional online features will always be opt-in.
 
 ## Contact
-Lucas Frazao · Open an issue at [github.com/Lucas-Frazao/student-planner-site/issues](https://github.com/Lucas-Frazao/student-planner-site/issues)
+Lucas Frazao · [lucasfrazao.apps@gmail.com](mailto:lucasfrazao.apps@gmail.com)

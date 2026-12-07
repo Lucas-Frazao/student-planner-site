@@ -3,11 +3,11 @@ title: Privacy Policy
 permalink: /privacy/
 ---
 
-# Privacy Policy: Student Planner
+# Privacy Policy: Classday
 
 _Last updated: December 6, 2026._
 
-Student Planner is a planner for students. It's built so that your schedule stays yours.
+Classday is a planner for students. It's built so that your schedule stays yours.
 
 ## The short version
 - **We don't collect any data.** No account, no analytics, no ads, no tracking.

@@ -3,7 +3,7 @@ title: Support
 permalink: /support/
 ---
 
-# Student Planner: Support
+# Classday: Support
 
 Questions, bugs or ideas: email [lucasfrazao.apps@gmail.com](mailto:lucasfrazao.apps@gmail.com), or tap **Send feedback** in the app (Today → ⚙︎ Settings → About). If you write from another device, please include your phone model and its iOS version.
 
@@ -16,7 +16,7 @@ Classes tab → Add a class. A class can meet at different times on different da
 In your school's website, open Calendar and look for "Calendar feed" or "Subscribe". Copy that link. In the app: Today → ⚙︎ Settings → School calendar → paste it → Connect. You'll see a preview of what will be added before anything changes. Use "Check for assignments" to get new ones later.
 
 **Reminders don't ring.**
-iPhone: Settings → Notifications → Student Planner. Android: Settings → Apps → Student Planner → Notifications, and make sure the "Reminders" category is on. Make sure notifications and sounds are allowed. On some Android phones, battery saving can delay reminders: set the app's battery use to "Unrestricted". In the app, Settings shows whether notifications are allowed.
+iPhone: Settings → Notifications → Classday. Android: Settings → Apps → Classday → Notifications, and make sure the "Reminders" category is on. Make sure notifications and sounds are allowed. On some Android phones, battery saving can delay reminders: set the app's battery use to "Unrestricted". In the app, Settings shows whether notifications are allowed.
 
 **What's the evening summary?**
 One notification each evening (8 PM by default) with tomorrow's classes and what's due. It's off until you turn it on.

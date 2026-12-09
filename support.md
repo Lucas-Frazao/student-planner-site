@@ -5,7 +5,7 @@ permalink: /support/
 
 # Classday: Support
 
-Questions, bugs or ideas: email [lucasfrazao.apps@gmail.com](mailto:lucasfrazao.apps@gmail.com), or tap **Send feedback** in the app (Today → ⚙︎ Settings → About). If you write from another device, please include your phone model and its iOS version.
+Questions, bugs or ideas: email [lucasfrazao.apps@gmail.com](mailto:lucasfrazao.apps@gmail.com), or tap **Send feedback** in the app (at the bottom of Today, or in ⚙︎ Settings → About). If you write from another device, please include your phone model and its iOS version.
 
 ## Common questions
 

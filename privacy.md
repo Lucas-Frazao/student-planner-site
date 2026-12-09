@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Privacy Policy: Classday
 
-_Last updated: December 6, 2026._
+_Last updated: December 8, 2026._
 
 Classday is a planner for students. It's built so that your schedule stays yours.
 
@@ -24,7 +24,7 @@ Only when **you** connect a school calendar (Settings → School calendar). The 
 Reminders and the optional evening summary are scheduled on your device (local notifications). They don't go through any server. You can turn them off in the app's Settings or in your phone's Settings.
 
 ## Feedback
-If you tap **Send feedback** (Settings → About), your own email app opens a draft to us. It includes only the app version and your phone's system version (for example "App 1.0.0 · iOS 18.2"), never your classes or assignments. Nothing is sent unless you send that email yourself. We use what you send only to answer you and improve the app.
+If you tap **Send feedback** (at the bottom of Today, or in Settings → About), your own email app opens a draft to us. It includes only the app version and your phone's system version (for example "App 1.0.0 · iOS 18.2"), never your classes or assignments. Nothing is sent unless you send that email yourself. We use what you send only to answer you and improve the app.
 
 ## Children
 The app does not collect personal information from anyone, including children under 13.
